@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Vidisha Dey, a second-year Computer Engineering student.">
+  <title>Vidisha Dey — Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Fixed background canvas container (stays behind all content and never blocks clicks) -->
+  <div class="content--canvas" aria-hidden="true"></div>
+
+  <!-- All page content sits inside this layer above the canvas -->
+  <div class="page-content">
+    <!-- ==================== HEADER START ==================== -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#home" class="header-brand" aria-label="Vidisha Dey — Home">
+          <img
+            src="assets/logo.png"
+            alt=""
+            class="header-brand__logo"
+            width="76"
+            height="76"
+          >
+        </a>
+
+        <!-- Mobile menu toggle button (visible on phones and small screens) -->
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About Me</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#other-details" class="nav-link">Other Details</a></li>
+            <li><a href="#connect" class="nav-link">Let's Connect</a></li>
+          </ul>
+
+          <a
+            href="assets/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--solid header-resume-btn"
+          >
+            Download Resume
+          </a>
+        </nav>
+      </div>
+    </header>
+    <!-- ==================== HEADER END ==================== -->
+
+    <main>
+      <!-- ==================== HOME START ==================== -->
+      <section class="home-section" id="home" aria-labelledby="home-name">
+        <div class="container home-inner">
+          <h1 class="home-name gradient-text home-reveal home-reveal--1" id="home-name">
+            VIDISHA DEY
+          </h1>
+
+          <p
+            class="home-typing home-reveal home-reveal--2"
+            aria-label="I'm a software developer and an AI enthusiast"
+          >
+            <span class="home-typing__prefix" aria-hidden="true">I'm </span><span class="home-typing__word" id="typing-word" aria-hidden="true"></span><span class="home-typing__cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="home-blurb home-reveal home-reveal--3">
+            Computer Engineering undergraduate exploring full-stack development, Java, and AI-powered technologies. Passionate about building, problem-solving, and turning ideas into reality. A tech enthusiast, artist, and lifelong learner driven by curiosity and creativity.
+          </p>
+        </div>
+      </section>
+      <!-- ==================== HOME END ==================== -->
+
+      <!-- ==================== ABOUT ME START ==================== -->
+      <section class="section about-section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-heading-wrap">
+            <h2 class="section-badge" id="about-heading">About Me</h2>
+          </div>
+
+          <div class="about-box">
+            <!-- Left 70%: Bio, Education, CGPA (no SGPA), and Leadership -->
+            <div class="about-bio">
+              <p>
+                I am Vidisha Dey, a second-year B.Tech Computer Engineering student seeking a software development internship. I enjoy building practical projects with Java, Python, C++, and JavaScript — including a honey traceability prototype featuring a tamper-evident SHA-256 ledger.
+              </p>
+
+              <div class="about-block">
+                <h3 class="about-subheading">Education</h3>
+                <p>
+                  JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune<br>
+                  B.Tech in Computer Engineering (2025 – 2029) &middot; CGPA: 8.95
+                </p>
+              </div>
+
+              <div class="about-block">
+                <h3 class="about-subheading">Leadership &amp; Roles</h3>
+                <ul class="about-list">
+                  <li>
+                    Team Lead, EPICS (Engineering Projects in Community Service) &mdash; RSCOE in collaboration with Purdue University, USA (March 2026 &ndash; Present). Leading a 4-member team building an ergonomic, portable, electricity-free outdoor sweeping aid; first working prototype complete and a second underway with 4 Purdue students.
+                  </li>
+                  <li>
+                    Design Team Member, ACM Student Chapter, RSCOE (2026 &ndash; Present).
+                  </li>
+                  <li>
+                    Social Media Team Member, ACES Student Chapter, RSCOE (2026 &ndash; Present).
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right 30%: Colored sub-boxes for technologies learnt -->
+            <aside class="about-skills" aria-label="Technologies learnt">
+              <div class="skill-box skill-box--languages">
+                <h3 class="skill-box__title">Languages</h3>
+                <p class="skill-box__items">Java, Python, C++, JavaScript, HTML, CSS</p>
+              </div>
+
+              <div class="skill-box skill-box--frameworks">
+                <h3 class="skill-box__title">Frameworks &amp; APIs</h3>
+                <p class="skill-box__items">Spring Boot, FastAPI, REST APIs</p>
+              </div>
+
+              <div class="skill-box skill-box--databases">
+                <h3 class="skill-box__title">Databases</h3>
+                <p class="skill-box__items">MongoDB, MySQL, PostgreSQL</p>
+              </div>
+
+              <div class="skill-box skill-box--tools">
+                <h3 class="skill-box__title">Tools &amp; Platforms</h3>
+                <p class="skill-box__items">Git, GitHub, Visual Studio Code</p>
+              </div>
+
+              <div class="skill-box skill-box--core">
+                <h3 class="skill-box__title">Core Subjects</h3>
+                <p class="skill-box__items">DSA, OOP, DBMS, Operating Systems, Computer Networks, COA</p>
+              </div>
+
+              <div class="skill-box skill-box--learning">
+                <h3 class="skill-box__title">Currently Learning</h3>
+                <p class="skill-box__items">Microservices Architecture</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== ABOUT ME END ==================== -->
+
+      <!-- ==================== PROJECTS START ==================== -->
+      <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-heading-wrap">
+            <a href="#projects-carousel" class="section-badge section-badge--btn" id="projects-heading">
+              See what I've done
+            </a>
+          </div>
+        </div>
+
+        <div class="container carousel-shell">
+          <!--
+            ================================================================
+            HOW TO ADD A NEW PROJECT CARD (no CSS or JS changes needed!)
+            1. Copy the commented <article> block below.
+            2. Paste it inside <div class="carousel-track projects-carousel" id="projects-carousel">.
+            3. Remove the comment markers around your copied card.
+            4. Put your project screenshot in assets/projects/ (e.g. assets/projects/my-app.jpg).
+               - To show the image, set src="assets/projects/my-app.jpg" and write clear alt text.
+               - If you don't have an image yet, leave src="" — a placeholder box shows automatically.
+            5. Replace the text inside:
+               - .project-card__title        (project name)
+               - .project-card__desc         (regular-weight summary; clamped when collapsed)
+               - .project-card__details-list (optional bullet points revealed by "More Details")
+               - .tag items                  (technologies used — add/remove <li> tags as needed)
+               - Demo link href              (replace [Demo link] with your live URL, or keep the span placeholder)
+               - Code link href              (your GitHub repo URL)
+            ================================================================
+          -->
+          <!--
+          <article class="project-card">
+            <div class="project-card__media">
+              <img
+                src=""
+                alt="Screenshot of [Project title]"
+                class="project-card__img"
+                loading="lazy"
+                draggable="false"
+              >
+              <div class="media-placeholder" aria-hidden="true">[Project image]</div>
+            </div>
+
+            <div class="project-card__body">
+              <h3 class="project-card__title">[Project title]</h3>
+              <p class="project-card__desc">[Short description of what the project does.]</p>
+
+              <div class="project-card__extra" hidden>
+                <ul class="project-card__details-list">
+                  <li>[Highlight or feature 1]</li>
+                  <li>[Highlight or feature 2]</li>
+                </ul>
+              </div>
+
+              <button type="button" class="card-details-btn" aria-expanded="false">
+                More Details
+              </button>
+
+              <ul class="tag-list" aria-label="Technologies used">
+                <li class="tag">[Tech 1]</li>
+                <li class="tag">[Tech 2]</li>
+              </ul>
+
+              <div class="project-card__links">
+                <span class="card-link card-link--placeholder">[Demo link]</span>
+                <a
+                  href="[Code link]"
+                  class="card-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+          -->
+
+          <div
+            class="carousel-track projects-carousel"
+            id="projects-carousel"
+            role="region"
+            aria-label="Projects carousel — swipe, drag, or scroll horizontally"
+            tabindex="0"
+          >
+            <!-- Project 1: Honey Chain -->
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  src=""
+                  alt="Screenshot of Honey Chain project"
+                  class="project-card__img"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <div class="media-placeholder" aria-hidden="true">[Project image]</div>
+              </div>
+
+              <div class="project-card__body">
+                <h3 class="project-card__title">Honey Chain: Honey Traceability and Smart Beekeeping Management</h3>
+                <p class="project-card__desc">
+                  Built a working prototype to record honey batches and quality status in MongoDB, with a SHA-256 hash-linked ledger that detects tampering and QR code generation linking each batch to a public consumer verification page.
+                </p>
+
+                <div class="project-card__extra" hidden>
+                  <ul class="project-card__details-list">
+                    <li>Built a working prototype to record honey batches and quality status stored in MongoDB.</li>
+                    <li>Implemented a SHA-256 hash-linked ledger that detects tampering with stored batch records.</li>
+                    <li>Added QR code generation linking each batch to a public consumer verification page.</li>
+                  </ul>
+                </div>
+
+                <button type="button" class="card-details-btn" aria-expanded="false">
+                  More Details
+                </button>
+
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li class="tag">MongoDB</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">SHA-256</li>
+                </ul>
+
+                <div class="project-card__links">
+                  <span class="card-link card-link--placeholder">[Demo link]</span>
+                  <a
+                    href="https://github.com/vidishadey/honey-management-using-blockchain"
+                    class="card-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Code
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: CPU Scheduling Visualiser -->
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  src="assets/projects/cpu.jpg"
+                  alt="Smart CPU Process Scheduler interface showing process input table and scheduling algorithm options"
+                  class="project-card__img"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <div class="media-placeholder" aria-hidden="true">[Project image]</div>
+              </div>
+
+              <div class="project-card__body">
+                <h3 class="project-card__title">CPU Scheduling Visualiser</h3>
+                <p class="project-card__desc">
+                  Developed an interactive browser-based simulator in a team accepting user-defined process inputs. Implemented FCFS, SRTF, and Round Robin, comparing average waiting and turnaround times.
+                </p>
+
+                <div class="project-card__extra" hidden>
+                  <ul class="project-card__details-list">
+                    <li>Developed an interactive browser-based simulator in a team, accepting user-defined process inputs.</li>
+                    <li>Implemented FCFS, SRTF, and Round Robin, comparing average waiting and turnaround times.</li>
+                  </ul>
+                </div>
+
+                <button type="button" class="card-details-btn" aria-expanded="false">
+                  More Details
+                </button>
+
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                </ul>
+
+                <div class="project-card__links">
+                  <span class="card-link card-link--placeholder">[Demo link]</span>
+                  <a
+                    href="https://github.com/vidishadey/CPU-Scheduling-Algorithms"
+                    class="card-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Code
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: EPICS Project -->
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  src="assets/projects/EPICS.gif"
+                  alt="Animated preview of the EPICS outdoor sweeping aid project"
+                  class="project-card__img"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <div class="media-placeholder" aria-hidden="true">[Project image]</div>
+              </div>
+
+              <div class="project-card__body">
+                <h3 class="project-card__title">EPICS Project: Outdoor Sweeping Aid</h3>
+                <p class="project-card__desc">
+                  Leading an interdisciplinary EPICS (Engineering Projects in Community Service) team at RSCOE, in collaboration with Purdue University, USA, to develop an ergonomic, portable and electricity-free outdoor sweeping aid. Focused on product design, engineering coordination and developing a practical, user-centric solution.
+                </p>
+
+                <div class="project-card__extra" hidden>
+                  <ul class="project-card__details-list">
+                    <li>Leading a 4-member RSCOE team in collaboration with Purdue University, USA (March 2026 &ndash; Present).</li>
+                    <li>Built a rough first working prototype; now developing a second prototype with 4 Purdue students.</li>
+                    <li>Focused on product design, engineering coordination, and developing a practical, user-centric solution.</li>
+                  </ul>
+                </div>
+
+                <button type="button" class="card-details-btn" aria-expanded="false">
+                  More Details
+                </button>
+
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li class="tag">Product Design</li>
+                  <li class="tag">Engineering Coordination</li>
+                  <li class="tag">EPICS</li>
+                </ul>
+
+                <div class="project-card__links">
+                  <span class="card-link card-link--placeholder">[Demo link]</span>
+                  <span class="card-link card-link--placeholder">[Code link]</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== PROJECTS END ==================== -->
+
+      <!-- ==================== OTHER DETAILS START ==================== -->
+      <section class="section other-details-section" id="other-details" aria-label="Hackathons and Certificates">
+        <div class="container">
+          <!-- ========== HACKATHONS SUBSECTION START ========== -->
+          <div class="details-group">
+            <div class="section-heading-wrap">
+              <h2 class="section-badge section-badge--hackathon" id="hackathons-heading">
+                Hackathons
+              </h2>
+            </div>
+
+            <!--
+              ================================================================
+              HOW TO ADD A NEW HACKATHON CARD (no CSS or JS changes needed!)
+              1. Copy the commented <article> block below.
+              2. Paste it inside <div class="carousel-track details-carousel" id="hackathons-carousel">.
+              3. Remove the comment markers around your copied card.
+              4. Put your certificate image in assets/hackathons/ (lowercase, no spaces).
+                 - Set src="assets/hackathons/your-file.jpg" and update alt + aria-label.
+                 - Leave src="" if you do not have an image yet (a placeholder box shows automatically).
+              5. Update the title, result/achievement, and year.
+              ================================================================
+            -->
+            <!--
+            <article class="detail-card detail-card--hackathon">
+              <button
+                type="button"
+                class="cert-media detail-card__media"
+                aria-label="View larger image for [Hackathon name]"
+              >
+                <img
+                  src=""
+                  alt="Certificate for [Hackathon name]"
+                  class="cert-media__img"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+              </button>
+              <div class="detail-card__body">
+                <p class="detail-card__meta">[Result / Achievement] &middot; [Year]</p>
+                <h3 class="detail-card__title">[Hackathon name]</h3>
+              </div>
+            </article>
+            -->
+
+            <div
+              class="carousel-track details-carousel"
+              id="hackathons-carousel"
+              role="region"
+              aria-labelledby="hackathons-heading"
+              tabindex="0"
+            >
+              <!-- Hackathon 1: IEEE INV.ENT -->
+              <article class="detail-card detail-card--hackathon">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger image for IEEE INV.ENT Pitch Competition"
+                >
+                  <img
+                    src="assets/hackathons/ieee-invent-2026.jpeg"
+                    alt="Team holding the Inv.Ent Pitch Competition 2026 booklet at Trinity Academy of Engineering"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Top 7 Finalist (80+ teams) &middot; 2026</p>
+                  <h3 class="detail-card__title">IEEE INV.ENT Pitch Competition</h3>
+                </div>
+              </article>
+
+              <!-- Hackathon 2: AIgnite -->
+              <article class="detail-card detail-card--hackathon">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger image for AIgnite 2026"
+                >
+                  <img
+                    src="assets/hackathons/aignite-2026.jpeg"
+                    alt="AIgnite 2026 Top 30 results showing Vidisha Dey at Rank 7 (other students blurred)"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Rank 7 of 250 students &middot; 2026</p>
+                  <h3 class="detail-card__title">AIgnite</h3>
+                </div>
+              </article>
+
+              <!-- Hackathon 3: INNOVATE 4 IMPACT -->
+              <article class="detail-card detail-card--hackathon">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for INNOVATE 4 IMPACT: AI4SDG Global Hackathon"
+                >
+                  <img
+                    src="assets/hackathons/innovate-4-impact.jpg"
+                    alt="Certificate of participation for INNOVATE 4 IMPACT: AI4SDG Global Hackathon 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Semi-Finalist &middot; 2026</p>
+                  <h3 class="detail-card__title">INNOVATE 4 IMPACT: AI4SDG Global Hackathon</h3>
+                </div>
+              </article>
+
+              <!-- Hackathon 4: Smart India Hackathon -->
+              <article class="detail-card detail-card--hackathon">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger image for Smart India Hackathon"
+                >
+                  <img
+                    src=""
+                    alt="Certificate for Smart India Hackathon"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">College-Level Selection &middot; 2026</p>
+                  <h3 class="detail-card__title">Smart India Hackathon</h3>
+                </div>
+              </article>
+
+              <!-- Hackathon 5: Recursion 5.0 -->
+              <article class="detail-card detail-card--hackathon">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Recursion 5.0 Coding Competition"
+                >
+                  <img
+                    src="assets/hackathons/recursion-5.jpg"
+                    alt="Certificate of participation for Recursion 5.0 Coding Competition, 11 April 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Final Round Qualifier &middot; 2026</p>
+                  <h3 class="detail-card__title">Recursion 5.0 Coding Competition</h3>
+                </div>
+              </article>
+
+              <!-- Hackathon 6: Codesprint 2026 -->
+              <article class="detail-card detail-card--hackathon">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Codesprint 2026"
+                >
+                  <img
+                    src="assets/hackathons/codesprint-2026.jpg"
+                    alt="Certificate of participation for Codesprint 2026 organised by Elite Coders on Unstop"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Participant &middot; 2026</p>
+                  <h3 class="detail-card__title">Codesprint 2026 &mdash; Elite Coders</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+          <!-- ========== HACKATHONS SUBSECTION END ========== -->
+
+          <!-- ========== CERTIFICATES SUBSECTION START ========== -->
+          <div class="details-group details-group--certificates">
+            <div class="section-heading-wrap section-heading-wrap--right">
+              <h2 class="section-badge section-badge--certificate" id="certificates-heading">
+                Certificates
+              </h2>
+            </div>
+
+            <!--
+              ================================================================
+              HOW TO ADD A NEW CERTIFICATE CARD (no CSS or JS changes needed!)
+              1. Copy the commented <article> block below.
+              2. Paste it inside <div class="carousel-track details-carousel" id="certificates-carousel">.
+              3. Remove the comment markers around your copied card.
+              4. Put your certificate picture in assets/certificates/ (lowercase, no spaces).
+                 - Set src="assets/certificates/your-file.jpg" and write clear alt text.
+                 - Leave src="" if you do not have a picture yet (a placeholder box shows automatically).
+              5. Update the issuer, year, and certificate title.
+              ================================================================
+            -->
+            <!--
+            <article class="detail-card detail-card--certificate">
+              <button
+                type="button"
+                class="cert-media detail-card__media"
+                aria-label="View larger certificate for [Certificate title]"
+              >
+                <img
+                  src=""
+                  alt="[Certificate title] certificate from [Certificate issuer]"
+                  class="cert-media__img"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+              </button>
+              <div class="detail-card__body">
+                <p class="detail-card__meta">[Certificate issuer] &middot; [Year]</p>
+                <h3 class="detail-card__title">[Certificate title]</h3>
+              </div>
+            </article>
+            -->
+
+            <div
+              class="carousel-track details-carousel"
+              id="certificates-carousel"
+              role="region"
+              aria-labelledby="certificates-heading"
+              tabindex="0"
+            >
+              <!-- Certificate 1: Introduction to Operating Systems -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Introduction to Operating Systems"
+                >
+                  <img
+                    src="assets/certificates/intro-os-nptel.jpg"
+                    alt="NPTEL Elite certificate for Introduction to Operating Systems, IIT Madras, 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">NPTEL &middot; 2026</p>
+                  <h3 class="detail-card__title">Introduction to Operating Systems</h3>
+                </div>
+              </article>
+
+              <!-- Certificate 2: Data Structure Basics -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Data Structure Basics"
+                >
+                  <img
+                    src="assets/certificates/dsa-upcurve.jpg"
+                    alt="Upcurve certificate for Data Structures for Beginners"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Upcurve &middot; 2026</p>
+                  <h3 class="detail-card__title">Data Structure Basics</h3>
+                </div>
+              </article>
+
+              <!-- Certificate 3: Introduction to MongoDB -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Introduction to MongoDB"
+                >
+                  <img
+                    src="assets/certificates/intro-mongodb.jpg"
+                    alt="Simplilearn certificate for Introduction to MongoDB, 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Simplilearn &middot; 2026</p>
+                  <h3 class="detail-card__title">Introduction to MongoDB</h3>
+                </div>
+              </article>
+
+              <!-- Certificate 4: PostgreSQL: Become a SQL Developer -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for PostgreSQL: Become a SQL Developer"
+                >
+                  <img
+                    src="assets/certificates/postgresql-sql-dev.jpg"
+                    alt="Simplilearn certificate for PostgreSQL: Become a SQL Developer, 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Simplilearn &middot; 2026</p>
+                  <h3 class="detail-card__title">PostgreSQL: Become a SQL Developer</h3>
+                </div>
+              </article>
+
+              <!-- Certificate 5: PostgreSQL: Aggregates, Grouping and Joins -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for PostgreSQL: Aggregates, Grouping and Joins"
+                >
+                  <img
+                    src="assets/certificates/postgresql-aggregates.jpg"
+                    alt="Simplilearn certificate for PostgreSQL Aggregates, Grouping, and Joins, 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Simplilearn &middot; 2026</p>
+                  <h3 class="detail-card__title">PostgreSQL: Aggregates, Grouping and Joins</h3>
+                </div>
+              </article>
+
+              <!-- Certificate 6: Basics of Biology -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Basics of Biology"
+                >
+                  <img
+                    src="assets/certificates/basics-of-biology.jpg"
+                    alt="NPTEL Elite certificate for Basics of Biology, IIT Guwahati, 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">NPTEL &middot; 2026</p>
+                  <h3 class="detail-card__title">Basics of Biology</h3>
+                </div>
+              </article>
+
+              <!-- Certificate 7: Python for Beginners -->
+              <article class="detail-card detail-card--certificate">
+                <button
+                  type="button"
+                  class="cert-media detail-card__media"
+                  aria-label="View larger certificate for Python for Beginners"
+                >
+                  <img
+                    src="assets/certificates/python-beginners.jpg"
+                    alt="Simplilearn certificate for Python for Beginners, 2026"
+                    class="cert-media__img"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <span class="media-placeholder" aria-hidden="true">[Certificate image]</span>
+                </button>
+                <div class="detail-card__body">
+                  <p class="detail-card__meta">Simplilearn &middot; 2026</p>
+                  <h3 class="detail-card__title">Python for Beginners</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+          <!-- ========== CERTIFICATES SUBSECTION END ========== -->
+        </div>
+      </section>
+      <!-- ==================== OTHER DETAILS END ==================== -->
+
+      <!-- ==================== CERTIFICATE LIGHTBOX START ==================== -->
+      <div
+        class="lightbox"
+        id="cert-lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Full certificate view"
+        hidden
+      >
+        <div class="lightbox__content">
+          <button
+            type="button"
+            class="lightbox__close"
+            id="lightbox-close"
+            aria-label="Close certificate preview"
+          >
+            Close &times;
+          </button>
+          <img src="" alt="" class="lightbox__img" id="lightbox-img">
+          <p class="lightbox__caption" id="lightbox-caption"></p>
+        </div>
+      </div>
+      <!-- ==================== CERTIFICATE LIGHTBOX END ==================== -->
+
+      <!-- ==================== LET'S CONNECT START ==================== -->
+      <section class="section connect-section" id="connect" aria-labelledby="connect-heading">
+        <div class="container">
+          <div class="connect-panel">
+            <h2 class="connect-heading gradient-text connect-reveal connect-reveal--1" id="connect-heading">
+              LET&rsquo;S<br>CONNECT!
+            </h2>
+
+            <p class="connect-text connect-reveal connect-reveal--2">
+              Have an opportunity, collaboration idea, or just want to say hello? I'd love to hear from you &mdash; drop a message and I'll get back to you.
+            </p>
+
+            <div class="connect-actions">
+              <a
+                href="https://linkedin.com/in/vidishadey"
+                class="btn btn--solid connect-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href="https://github.com/vidishadey"
+                class="btn btn--solid connect-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="mailto:vidisha.dey07@gmail.com"
+                class="btn btn--solid connect-btn"
+              >
+                Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== LET'S CONNECT END ==================== -->
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="site-footer__text">Vidisha Dey &middot; Computer Engineering</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Load util.js BEFORE coalesce.js because coalesce.js uses its math helpers -->
+  <script src="js/util.js"></script>
+  <script src="js/coalesce.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
